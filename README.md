@@ -26,7 +26,7 @@ Sales-Performance-Analysis/
 ├── dashboard/               # Power BI .pbix file
 └── README.md
 
-## 📈 Dashboard Pages
+## Dashboard Pages
 ### Page 1 — Revenue Overview
 ![Revenue Overview](visuals/page1_revenue_overview.png)
 
